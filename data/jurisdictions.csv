@@ -1,0 +1,44 @@
+jurisdiction,iso2,on_ftx_us_list,on_pwc_bahamas_list,note,reclaim_capital_page
+Afghanistan,AF,True,True,,https://reclaim-capital.com/ftx-restricted-countries/afghanistan/
+Algeria,DZ,True,True,,https://reclaim-capital.com/ftx-restricted-countries/algeria/
+Bangladesh,BD,True,True,,https://reclaim-capital.com/ftx-restricted-countries/bangladesh/
+Belarus,BY,True,True,,https://reclaim-capital.com/ftx-restricted-countries/belarus/
+Burundi,BI,True,True,,https://reclaim-capital.com/ftx-restricted-countries/burundi/
+Cambodia,KH,True,True,,https://reclaim-capital.com/ftx-restricted-countries/cambodia/
+Cameroon,CM,True,True,,https://reclaim-capital.com/ftx-restricted-countries/cameroon/
+Central African Republic,CF,True,True,,https://reclaim-capital.com/ftx-restricted-countries/central-african-republic/
+Chad,TD,True,True,,https://reclaim-capital.com/ftx-restricted-countries/chad/
+China,CN,True,True,,
+Colombia,CO,True,True,,https://reclaim-capital.com/ftx-restricted-countries/colombia/
+"Congo, Democratic Republic of the",CD,True,True,,https://reclaim-capital.com/ftx-restricted-countries/dr-congo/
+"Congo, Republic of the",CG,True,True,,https://reclaim-capital.com/ftx-restricted-countries/republic-of-the-congo/
+Cuba,CU,True,True,,
+Egypt,EG,True,True,,https://reclaim-capital.com/ftx-restricted-countries/egypt/
+Equatorial Guinea,GQ,True,True,,https://reclaim-capital.com/ftx-restricted-countries/equatorial-guinea/
+Ethiopia,ET,True,True,,https://reclaim-capital.com/ftx-restricted-countries/ethiopia/
+Fiji,FJ,True,True,,https://reclaim-capital.com/ftx-restricted-countries/fiji/
+Gabon,GA,True,True,,https://reclaim-capital.com/ftx-restricted-countries/gabon/
+Honduras,HN,True,True,,https://reclaim-capital.com/ftx-restricted-countries/honduras/
+Iran,IR,True,True,,
+Iraq,IQ,True,True,,https://reclaim-capital.com/ftx-restricted-countries/iraq/
+Kuwait,KW,True,True,,https://reclaim-capital.com/ftx-restricted-countries/kuwait/
+Lebanon,LB,True,True,,https://reclaim-capital.com/ftx-restricted-countries/lebanon/
+Lesotho,LS,True,True,,https://reclaim-capital.com/ftx-restricted-countries/lesotho/
+Libya,LY,True,True,,https://reclaim-capital.com/ftx-restricted-countries/libya/
+Macau,MO,True,True,,https://reclaim-capital.com/ftx-restricted-countries/macau/
+Malawi,MW,True,True,,https://reclaim-capital.com/ftx-restricted-countries/malawi/
+Maldives,MV,True,True,,https://reclaim-capital.com/ftx-restricted-countries/maldives/
+Moldova,MD,True,True,,https://reclaim-capital.com/ftx-restricted-countries/moldova/
+Morocco,MA,True,True,,https://reclaim-capital.com/ftx-restricted-countries/morocco/
+Myanmar (Burma),MM,True,True,,https://reclaim-capital.com/ftx-restricted-countries/myanmar/
+Nepal,NP,True,True,,https://reclaim-capital.com/ftx-restricted-countries/nepal/
+North Korea,KP,True,True,,
+Qatar,QA,True,True,,https://reclaim-capital.com/ftx-restricted-countries/qatar/
+Russia,RU,True,True,,https://reclaim-capital.com/ftx-restricted-countries/russia/
+Saudi Arabia,SA,True,True,,https://reclaim-capital.com/ftx-restricted-countries/saudi-arabia/
+Somalia,SO,True,True,,https://reclaim-capital.com/ftx-restricted-countries/somalia/
+Sudan,SD,True,True,,https://reclaim-capital.com/ftx-restricted-countries/sudan/
+Syria,SY,True,True,,https://reclaim-capital.com/ftx-restricted-countries/syria/
+Tunisia,TN,True,True,,https://reclaim-capital.com/ftx-restricted-countries/tunisia/
+Ukraine (Sanctioned Regions),UA,True,True,"Crimea, Donetsk, Luhansk, Zaporizhzhia and Kherson regions only",https://reclaim-capital.com/ftx-restricted-countries/ukraine/
+Western Sahara,EH,True,True,,https://reclaim-capital.com/ftx-restricted-countries/western-sahara/

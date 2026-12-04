@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "dataset": "Jurisdictions where FTX creditors currently cannot receive distributions",
+    "ftx_us_source": "https://support.ftx.com/hc/en-us/articles/33190623459092-General-Information-on-Distribution-Service-Providers",
+    "ftx_us_list_as_of": "2026-10-30",
+    "pwc_bahamas_source": "https://www.pwc.com/bs/en/services/business-restructuring-ftx-digital-markets/potentially-restricted-foreign-jurisdictions.html",
+    "pwc_bahamas_list_as_of": "2026-12-01",
+    "count_ftx_us": 43,
+    "count_pwc_bahamas": 43,
+    "last_verified": "2026-12-04",
+    "maintainer": "Reclaim Capital (ReclaimCapital LLC)",
+    "maintainer_url": "https://reclaim-capital.com/",
+    "hub_url": "https://reclaim-capital.com/ftx-restricted-countries/"
+  },
+  "jurisdictions": [
+    {
+      "jurisdiction": "Afghanistan",
+      "iso2": "AF",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/afghanistan/"
+    },
+    {
+      "jurisdiction": "Algeria",
+      "iso2": "DZ",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/algeria/"
+    },
+    {
+      "jurisdiction": "Bangladesh",
+      "iso2": "BD",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/bangladesh/"
+    },
+    {
+      "jurisdiction": "Belarus",
+      "iso2": "BY",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/belarus/"
+    },
+    {
+      "jurisdiction": "Burundi",
+      "iso2": "BI",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/burundi/"
+    },
+    {
+      "jurisdiction": "Cambodia",
+      "iso2": "KH",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/cambodia/"
+    },
+    {
+      "jurisdiction": "Cameroon",
+      "iso2": "CM",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/cameroon/"
+    },
+    {
+      "jurisdiction": "Central African Republic",
+      "iso2": "CF",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/central-african-republic/"
+    },
+    {
+      "jurisdiction": "Chad",
+      "iso2": "TD",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/chad/"
+    },
+    {
+      "jurisdiction": "China",
+      "iso2": "CN",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": ""
+    },
+    {
+      "jurisdiction": "Colombia",
+      "iso2": "CO",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/colombia/"
+    },
+    {
+      "jurisdiction": "Congo, Democratic Republic of the",
+      "iso2": "CD",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/dr-congo/"
+    },
+    {
+      "jurisdiction": "Congo, Republic of the",
+      "iso2": "CG",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/republic-of-the-congo/"
+    },
+    {
+      "jurisdiction": "Cuba",
+      "iso2": "CU",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": ""
+    },
+    {
+      "jurisdiction": "Egypt",
+      "iso2": "EG",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/egypt/"
+    },
+    {
+      "jurisdiction": "Equatorial Guinea",
+      "iso2": "GQ",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/equatorial-guinea/"
+    },
+    {
+      "jurisdiction": "Ethiopia",
+      "iso2": "ET",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/ethiopia/"
+    },
+    {
+      "jurisdiction": "Fiji",
+      "iso2": "FJ",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/fiji/"
+    },
+    {
+      "jurisdiction": "Gabon",
+      "iso2": "GA",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/gabon/"
+    },
+    {
+      "jurisdiction": "Honduras",
+      "iso2": "HN",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/honduras/"
+    },
+    {
+      "jurisdiction": "Iran",
+      "iso2": "IR",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": ""
+    },
+    {
+      "jurisdiction": "Iraq",
+      "iso2": "IQ",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/iraq/"
+    },
+    {
+      "jurisdiction": "Kuwait",
+      "iso2": "KW",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/kuwait/"
+    },
+    {
+      "jurisdiction": "Lebanon",
+      "iso2": "LB",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/lebanon/"
+    },
+    {
+      "jurisdiction": "Lesotho",
+      "iso2": "LS",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/lesotho/"
+    },
+    {
+      "jurisdiction": "Libya",
+      "iso2": "LY",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/libya/"
+    },
+    {
+      "jurisdiction": "Macau",
+      "iso2": "MO",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/macau/"
+    },
+    {
+      "jurisdiction": "Malawi",
+      "iso2": "MW",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/malawi/"
+    },
+    {
+      "jurisdiction": "Maldives",
+      "iso2": "MV",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/maldives/"
+    },
+    {
+      "jurisdiction": "Moldova",
+      "iso2": "MD",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/moldova/"
+    },
+    {
+      "jurisdiction": "Morocco",
+      "iso2": "MA",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/morocco/"
+    },
+    {
+      "jurisdiction": "Myanmar (Burma)",
+      "iso2": "MM",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/myanmar/"
+    },
+    {
+      "jurisdiction": "Nepal",
+      "iso2": "NP",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/nepal/"
+    },
+    {
+      "jurisdiction": "North Korea",
+      "iso2": "KP",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": ""
+    },
+    {
+      "jurisdiction": "Qatar",
+      "iso2": "QA",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/qatar/"
+    },
+    {
+      "jurisdiction": "Russia",
+      "iso2": "RU",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/russia/"
+    },
+    {
+      "jurisdiction": "Saudi Arabia",
+      "iso2": "SA",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/saudi-arabia/"
+    },
+    {
+      "jurisdiction": "Somalia",
+      "iso2": "SO",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/somalia/"
+    },
+    {
+      "jurisdiction": "Sudan",
+      "iso2": "SD",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/sudan/"
+    },
+    {
+      "jurisdiction": "Syria",
+      "iso2": "SY",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/syria/"
+    },
+    {
+      "jurisdiction": "Tunisia",
+      "iso2": "TN",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/tunisia/"
+    },
+    {
+      "jurisdiction": "Ukraine (Sanctioned Regions)",
+      "iso2": "UA",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "Crimea, Donetsk, Luhansk, Zaporizhzhia and Kherson regions only",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/ukraine/"
+    },
+    {
+      "jurisdiction": "Western Sahara",
+      "iso2": "EH",
+      "on_ftx_us_list": true,
+      "on_pwc_bahamas_list": true,
+      "note": "",
+      "reclaim_capital_page": "https://reclaim-capital.com/ftx-restricted-countries/western-sahara/"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-01",
+      "list": "PwC (FTX Digital Markets, Bahamas)",
+      "change": "List updated to 43 jurisdictions, identical to the FTX US list. Removed: Pakistan, Rwanda, Zimbabwe. Ukraine narrowed from the whole country to the five sanctioned regions.",
+      "evidence": "PwC page \"Last Updated: 01 December 2026\"; previous version (46 jurisdictions) recorded by Reclaim Capital on 2026-11-19"
+    },
+    {
+      "date": "2026-10-30",
+      "list": "FTX Support (US case)",
+      "change": "List of 43 jurisdictions not eligible for distributions as of this date.",
+      "evidence": "FTX Support article, updated 2026-11-02"
+    }
+  ]
+}
